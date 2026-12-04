@@ -1,11 +1,16 @@
 import type { DataSource } from './ports';
 import { mockDataSource } from './mock/adapters';
+import { httpDataSource } from './http';
 
 /**
- * 화면이 쓰는 데이터 소스. 백엔드 리뉴얼 API가 생기면 http 어댑터를 추가하고 VITE_DATA_SOURCE로 고른다.
- * 지금은 목 어댑터만 있다.
+ * 화면이 쓰는 데이터 소스.
+ * VITE_DATA_SOURCE=http이면 실제 백엔드 API(http 어댑터)를 쓰고, 기본값은 목 어댑터다.
  */
-export const data: DataSource = mockDataSource;
+const sourceKind = typeof import.meta !== 'undefined' ? import.meta.env?.VITE_DATA_SOURCE : undefined;
+
+export const data: DataSource = sourceKind === 'http' ? httpDataSource : mockDataSource;
 
 export { DataError } from './ports';
 export type { DataSource } from './ports';
+export { createHttpDataSource, httpDataSource } from './http';
+export { mockDataSource } from './mock/adapters';
