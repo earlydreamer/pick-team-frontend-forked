@@ -5,9 +5,11 @@ on:
   push:
     branches:
       - codex/frontend-redesign
+      - develop
   pull_request:
     branches:
       - codex/frontend-redesign
+      - develop
   workflow_dispatch:
 
 jobs:
