@@ -48,6 +48,14 @@
   --ds-peri-900: #1f2058;
 
   --ds-radius: 12px;
+
+  /*
+   * 브랜드 표식 색(4K 에셋 pickteam-mark.svg). 로고는 테마와 관계없이 같은 색을 쓰므로 다크 값을 두지 않습니다.
+   * 원본: docs/design-reference/v4k/, 런타임 파일: public/design-assets/v4k/branding/
+   */
+  --ds-brand-mark-start: #8b86df;
+  --ds-brand-mark-end: #514e9b;
+  --ds-brand-mark-accent: #dad8ff;
 }
 
 [data-ds-theme='dark'] {

@@ -73,7 +73,15 @@ export const HomeScreen: React.FC = () => {
     <div className="mx-auto w-full max-w-6xl px-4 py-6 sm:px-6 lg:px-10 lg:py-8">
       <header>
         <h1 className="text-2xl font-bold leading-8">안녕하세요, {me.data.name}님</h1>
-        <p className="mt-0.5 text-sm text-muted">{workspace.data.name}</p>
+        {/*
+          4K 시안(02-workspace)의 구름 배너. 배경 그림은 장식이고, 글자는 왼쪽의 진한 남색 덧칠 위에만 두어
+          배너 오른쪽·아래의 밝은 영역과 관계없이 흰 글자 대비를 확보한다.
+        */}
+        <div className="relative mt-4 overflow-hidden rounded-modal bg-[#171e58] bg-[url('/design-assets/v4k/backgrounds/workspace-cloud-banner.svg')] bg-cover bg-center">
+          <div className="bg-gradient-to-r from-[#171e58]/90 via-[#171e58]/60 to-transparent px-5 py-6 sm:px-7 sm:py-8">
+            <p className="text-xl font-bold leading-7 text-white sm:text-2xl sm:leading-8">{workspace.data.name}</p>
+          </div>
+        </div>
       </header>
 
       <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">

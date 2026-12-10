@@ -1,0 +1,121 @@
+{
+  "source": "PickTeam UI design board generated from conversational design reference",
+  "rendering": "source/board.html at 1536x1024 CSS pixels; browser screenshot at deviceScaleFactor 2.5 = 3840x2560",
+  "standalone_assets": [
+    {
+      "file": "assets/illustrations/landing-hero-composite.png",
+      "purpose": "text-free composite, ready to use as CSS background; 1500x850"
+    },
+    {
+      "file": "assets/branding/pickteam-logo.svg",
+      "purpose": "scalable logo with wordmark"
+    },
+    {
+      "file": "assets/branding/pickteam-mark.svg",
+      "purpose": "scalable compact mark"
+    },
+    {
+      "file": "assets/backgrounds/landing-hero-polygons.svg",
+      "purpose": "desktop landing hero under character graphic"
+    },
+    {
+      "file": "assets/backgrounds/workspace-cloud-banner.svg",
+      "purpose": "workspace hero/banner backdrop, responsive"
+    },
+    {
+      "file": "assets/backgrounds/login-night-sky.svg",
+      "purpose": "auth visual panel background"
+    },
+    {
+      "file": "assets/decorations/sparkles.svg",
+      "purpose": "decorative sparkle overlay"
+    },
+    {
+      "file": "assets/illustrations/hero-character-cutout.png",
+      "purpose": "alpha PNG derived from AI reference; cutout may need art-director cleanup"
+    },
+    {
+      "file": "assets/illustrations/landing-character-reference-with-background.png",
+      "purpose": "uncut original artwork reference; not a transparent element"
+    },
+    {
+      "file": "assets/illustrations/login-side-panel-crop.png",
+      "purpose": "original login illustration with embedded text"
+    }
+  ],
+  "reference_screens": [
+    {
+      "file": "screen-references/01-landing-desktop.png",
+      "native_crop": [
+        8,
+        10,
+        543,
+        649
+      ]
+    },
+    {
+      "file": "screen-references/02-workspace-desktop.png",
+      "native_crop": [
+        552,
+        10,
+        1344,
+        649
+      ]
+    },
+    {
+      "file": "screen-references/03-workspace-mobile.png",
+      "native_crop": [
+        1354,
+        10,
+        1529,
+        649
+      ]
+    },
+    {
+      "file": "screen-references/04-auth-desktop.png",
+      "native_crop": [
+        8,
+        675,
+        370,
+        1015
+      ]
+    },
+    {
+      "file": "screen-references/05-team-discovery.png",
+      "native_crop": [
+        380,
+        675,
+        825,
+        1015
+      ]
+    },
+    {
+      "file": "screen-references/06-kanban.png",
+      "native_crop": [
+        835,
+        675,
+        1285,
+        1015
+      ]
+    },
+    {
+      "file": "screen-references/07-task-approval.png",
+      "native_crop": [
+        1295,
+        675,
+        1529,
+        1015
+      ]
+    }
+  ],
+  "design_tokens": "design-tokens/tokens.css",
+  "prototype": "source/board.html",
+  "note": "Screens are visual references, not validated UI implementations or production-ready React code.",
+  "final_board": "board/pickteam-reference-board-4k.png",
+  "original_4k_upscaled": "board/original-ai-concept-4k-upscaled.png",
+  "notes": [
+    "4K board is rebuilt at 3840x2560 from layout and SVG; not pixel-identical to AI-generated montage",
+    "The extracted hero character mask has background artifacts. Prefer complete landing-hero-composite.png for production-looking mockups.",
+    "21 standalone icons are in assets/icons/*.svg"
+  ]
+}

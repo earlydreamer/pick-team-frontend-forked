@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="PickTeam logo mark">
+  <defs><linearGradient id="g" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse"><stop stop-color="#8B86DF"/><stop offset="1" stop-color="#514E9B"/></linearGradient></defs>
+  <rect x="3" y="3" width="58" height="58" rx="15" fill="url(#g)"/>
+  <path d="M20 18h13c9 0 14 5 14 13s-5 13-14 13h-5v5h-8V18zm8 8v11h5c4 0 6-2 6-5.5S37 26 33 26h-5z" fill="#fff"/>
+  <path d="M40 13h12v6h-4v22h-5V19h-3v-6z" fill="#DAD8FF"/>
+</svg>

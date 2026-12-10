@@ -1,0 +1,32 @@
+/* PickTeam visual proposal. Verify final pairwise contrast against WCAG 2.2 AA. */
+:root {
+  --pt-brand-50: #F4F3FF;
+  --pt-brand-100: #EAE9FF;
+  --pt-brand-200: #D8D6FA;
+  --pt-brand-300: #B9B6EF;
+  --pt-brand-400: #9793E2;
+  --pt-brand-500: #7F7ACD;
+  --pt-brand-600: #6663B5; /* Very Peri-inspired primary */
+  --pt-brand-700: #514D98;
+  --pt-brand-800: #3B3978;
+  --pt-brand-900: #282850;
+  --pt-ink: #11162F;
+  --pt-muted: #5D6480;
+  --pt-surface: #FFFFFF;
+  --pt-subtle: #F7F8FC;
+  --pt-border: #E4E6F0;
+  --pt-success: #168264;
+  --pt-warning: #A85A0E;
+  --pt-danger: #C33D52;
+  --pt-focus: #3830A8;
+  --pt-font: 'Pretendard', 'Noto Sans CJK KR', system-ui, sans-serif;
+  --pt-radius-sm: 8px;
+  --pt-radius-md: 12px;
+  --pt-radius-lg: 18px;
+  --pt-radius-xl: 24px;
+  --pt-shadow-sm: 0 2px 8px rgb(16 23 68 / .07);
+  --pt-shadow-md: 0 8px 24px rgb(16 23 68 / .11);
+  --pt-space-1: 4px; --pt-space-2: 8px; --pt-space-3: 12px;
+  --pt-space-4: 16px; --pt-space-5: 20px; --pt-space-6: 24px;
+  --pt-space-8: 32px; --pt-space-12: 48px;
+}

@@ -1,0 +1,28 @@
+@page { size: 1536px 1024px; margin: 0; }
+html,body{width:1536px;height:1024px;overflow:hidden}
+.board{width:1536px;height:1024px}
+.work-metrics,.work-panels,.mobile .small-stats,.filters,.member-grid,.kan-columns{display:flex !important}
+.work-metrics .metric{width:24%}.work-panels .panel{width:50%}.mobile .small-stats{flex-wrap:wrap}.mobile .sm-stat{width:47%}.filters .select{width:25%}.member-grid .member{width:49%}.kan-columns .kan-col{width:33%}
+.board{position:relative}
+.row.top{display:block;position:absolute;top:9px;left:8px;width:1520px;height:639px}
+.row.bottom{display:block;position:absolute;top:675px;left:8px;width:1520px;height:341px;margin:0}
+.row .frame{position:absolute;top:0}
+.row.top .frame:nth-child(1){left:0}
+.row.top .frame:nth-child(2){left:545px}
+.row.top .frame:nth-child(3){left:1347px}
+.row.bottom .frame:nth-child(1){left:0}
+.row.bottom .frame:nth-child(2){left:372px}
+.row.bottom .frame:nth-child(3){left:827px}
+.row.bottom .frame:nth-child(4){left:1289px}
+.landing header{gap:12px}.landing header nav{gap:12px;white-space:nowrap}.landing header nav span{white-space:nowrap;display:inline-block}.landing header .right{white-space:nowrap}.landing .landing-actions .btn{min-width:0;flex-shrink:0}.landing-cta .btn{width:auto;flex-grow:0;padding:8px 12px}
+.btn{white-space:nowrap;line-height:1.1;min-height:25px;padding-top:7px;padding-bottom:7px}
+/* WeasyPrint applies left displacement after static inline position for absolute flex children. */
+.row.top .frame:nth-child(2), .row.bottom .frame:nth-child(2){left:10px}
+.row.top .frame:nth-child(3), .row.bottom .frame:nth-child(3){left:20px}
+.row.bottom .frame:nth-child(4){left:30px}
+.disc .member-grid{display:block!important}
+.disc .member{position:absolute!important;top:151px;left:16px;width:205px;height:207px}
+.disc .member:nth-child(2){left:229px}
+.approve .approve-actions{position:absolute!important;top:290px!important;bottom:auto!important;left:15px;right:15px}
+.landing .landing-main{background-image:url('../assets/illustrations/landing-hero-composite.png')!important}
+.landing .illustration{display:none!important}

@@ -7,26 +7,37 @@ import { data } from '@/renewal/data';
 import { Badge, Button, Input } from '@/renewal/ui';
 import { BrandLockup } from '@/renewal/shell/BrandMark';
 
-/** 인증 화면 틀(10 §4). 셸 없이 가운데 카드 하나로 보여 준다. */
+/**
+ * 인증 화면 틀(10 §4). 셸 없이 가운데 카드 하나로 보여 준다.
+ * 1024px 이상에서는 왼쪽에 4K 시안(04-auth)의 야경 배경 패널을 둔다. 글자 없는 장식이라 보조 기술에서 숨긴다.
+ */
 export const AuthLayout: React.FC<{ title: string; description?: React.ReactNode; children: React.ReactNode; footer?: React.ReactNode }> = ({
   title,
   description,
   children,
   footer,
 }) => (
-  <div className="flex min-h-screen flex-col items-center bg-surface-low px-4 py-10 sm:justify-center">
-    <header className="mb-6 flex items-center gap-2">
-      <Link to="/" aria-label="Pick Team 첫 화면">
-        <BrandLockup />
-      </Link>
-      {data.kind === 'mock' && <Badge tone="warning">목업 데이터</Badge>}
-    </header>
-    <main className="w-full max-w-md rounded-modal border border-outline-soft bg-surface p-6 shadow-sm sm:p-8">
-      <h1 className="text-2xl font-bold leading-8">{title}</h1>
-      {description && <p className="mt-1.5 text-[0.9375rem] leading-6 text-muted">{description}</p>}
-      <div className="mt-6">{children}</div>
-    </main>
-    {footer && <footer className="mt-5 text-center text-sm text-muted">{footer}</footer>}
+  <div className="flex min-h-screen bg-surface-low">
+    <div
+      aria-hidden="true"
+      className="relative hidden w-[38%] max-w-xl shrink-0 overflow-hidden bg-[#272c76] bg-[url('/design-assets/v4k/backgrounds/login-night-sky.svg')] bg-cover bg-bottom lg:block"
+    >
+      <img src="/design-assets/v4k/decorations/sparkles.svg" alt="" className="absolute left-[12%] top-[14%] w-40 opacity-80" />
+    </div>
+    <div className="flex min-w-0 flex-1 flex-col items-center px-4 py-10 sm:justify-center">
+      <header className="mb-6 flex items-center gap-2">
+        <Link to="/" aria-label="Pick Team 첫 화면">
+          <BrandLockup />
+        </Link>
+        {data.kind === 'mock' && <Badge tone="warning">목업 데이터</Badge>}
+      </header>
+      <main className="w-full max-w-md rounded-modal border border-outline-soft bg-surface p-6 shadow-sm sm:p-8">
+        <h1 className="text-2xl font-bold leading-8">{title}</h1>
+        {description && <p className="mt-1.5 text-[0.9375rem] leading-6 text-muted">{description}</p>}
+        <div className="mt-6">{children}</div>
+      </main>
+      {footer && <footer className="mt-5 text-center text-sm text-muted">{footer}</footer>}
+    </div>
   </div>
 );
 
